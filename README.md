@@ -1,123 +1,81 @@
-📘 Python Program: Inheritance Example (Animal, Dog, Cat)
+# Python OOP – Inheritance Example
 
-📌 Overview
+## Overview
 
-This Python program demonstrates Inheritance, an important concept of Object-Oriented Programming (OOP).
+This project demonstrates the concept of **Inheritance in Python Object-Oriented Programming (OOP)**.
 
-A parent class (Animal) is created with a method speak().
-Two child classes (Dog and Cat) inherit the behavior from the parent class.
+It shows how multiple child classes (`Dog` and `Cat`) can inherit methods and properties from a parent class (`Animal`) without writing the same code again.
 
-Inheritance allows one class to reuse the properties and methods of another class.
+## Source Code
 
-⚙️ Source Code
+```python
 class Animal:
     def speak(self):
         print("Animal make sound")
 
 class Dog(Animal):
     pass
-        
-class cat(Animal):
-    pass
-
-d = Dog()
-d.speak()
-
-🧠 How the Program Works
-1️⃣ Parent Class
-class Animal:
-
-Animal is the base (parent) class.
-
-It contains a method speak().
-
-2️⃣ Parent Method
-def speak(self):
-    print("Animal make sound")
-
-This method prints a message when called.
-
-3️⃣ Child Class (Dog)
-class Dog(Animal):
-    pass
-
-Dog inherits from Animal.
-
-pass means no additional code is added.
-
-It automatically gets access to the speak() method.
-
-4️⃣ Child Class (Cat)
-class cat(Animal):
-    pass
-
-cat also inherits from Animal.
-
-It can use the same methods from the parent class.
-
-(Note: In Python, class names usually start with a capital letter, so Cat would be preferred.)
-
-5️⃣ Create an Object
-d = Dog()
-
-d is an object of the Dog class.
-
-6️⃣ Call the Method
-d.speak()
-
-Even though Dog does not define speak(), it inherits the method from Animal.
-
-▶️ Output
-Animal make sound
-🔑 Key Concepts Demonstrated
-
-Classes
-
-Inheritance
-
-Parent class (Base class)
-
-Child class (Derived class)
-
-Method reuse
-
-pass keyword
-
-🚀 Improved Version (More Realistic)
-class Animal:
-    def speak(self):
-        print("Animal makes sound")
-
-class Dog(Animal):
-    def speak(self):
-        print("Dog barks")
 
 class Cat(Animal):
-    def speak(self):
-        print("Cat meows")
+    pass
 
 d = Dog()
-c = Cat()
-
 d.speak()
-c.speak()
+```
 
-Output:
+## Output
 
-Dog barks
-Cat meows
+```text
+Animal make sound
+```
 
-This example shows method overriding, where child classes provide their own implementation.
+## Concepts Covered
 
-📚 Learning Outcome
+- **Inheritance:** Allows one class to acquire the methods and properties of another class.
+- **Parent Class:** `Animal` is the parent class that contains the `speak()` method.
+- **Child Classes:** `Dog` and `Cat` inherit from the `Animal` class.
+- **pass Statement:** Used when a class has no additional implementation of its own.
+- **Code Reusability:** Child classes can use methods from the parent class without redefining them.
+- **Object Creation:** An object of the `Dog` class is created using `Dog()`.
 
-After studying this program, you will understand:
+## How It Works
 
-How inheritance works in Python
+1. The `Animal` class is created with a method named `speak()`.
+2. The `Dog` class inherits from `Animal`.
+3. The `Cat` class also inherits from `Animal`.
+4. Both child classes can access the `speak()` method from the parent class.
+5. An object `d` is created from the `Dog` class.
+6. Calling `d.speak()` executes the inherited method and prints the output.
 
-How child classes reuse methods from parent classes
+## Inheritance Structure
 
-The role of base and derived classes
+```text
+        Animal
+        /    \
+      Dog    Cat
+```
 
-<img width="534" height="679" alt="image" src="https://github.com/user-attachments/assets/e1b3ea82-f207-4eb1-8768-68592d71a7fd" />
+## Requirements
 
+- Python 3.x
+- Any Python IDE or code editor (VS Code, PyCharm, IDLE, etc.)
+
+## How to Run
+
+1. Save the code in a file named `inheritance.py`.
+2. Open a terminal in the project directory.
+3. Execute the following command:
+
+```bash
+python inheritance.py
+```
+
+## Learning Objective
+
+The objective of this program is to understand how inheritance works in Python, how child classes access parent class methods, and how inheritance helps improve code reusability.
+
+## Author
+
+**Pranay Jadhao**
+
+GitHub: [PRANAY-1234567](https://github.com/PRANAY-1234567)
