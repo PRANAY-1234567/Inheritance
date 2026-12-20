@@ -10,3 +10,4 @@ class cat(Animal):
 
 d = Dog()
 d.speak()
+
